@@ -1,0 +1,268 @@
+/* frontend/src/styles/components.css */
+/* Loading Component */
+.loading-spinner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+}
+
+.loading-spinner .spinner-border {
+  width: 3rem;
+  height: 3rem;
+}
+
+/* Common Card Styles */
+.custom-card {
+  border: none;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.custom-card:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Button Styles */
+.btn-custom {
+  padding: 0.75rem 1.5rem;
+  font-weight: 500;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.btn-custom:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Form Styles */
+.form-custom .form-control {
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  padding: 0.75rem;
+  transition: border-color 0.3s ease;
+}
+
+.form-custom .form-control:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+/* Badge Styles */
+.badge-custom {
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-weight: 500;
+}
+
+/* Alert Styles */
+.alert-custom {
+  border-radius: 8px;
+  border: none;
+  padding: 1rem 1.5rem;
+}
+
+/* Table Styles */
+.table-custom {
+  background-color: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.table-custom thead {
+  background-color: #f8f9fa;
+}
+
+.table-custom th {
+  border-bottom: 2px solid #dee2e6;
+  font-weight: 600;
+  color: #495057;
+}
+
+/* Modal Styles */
+.modal-custom .modal-content {
+  border-radius: 10px;
+  border: none;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.modal-custom .modal-header {
+  border-bottom: 1px solid #eee;
+  padding: 1.5rem;
+}
+
+.modal-custom .modal-body {
+  padding: 1.5rem;
+}
+
+.modal-custom .modal-footer {
+  border-top: 1px solid #eee;
+  padding: 1.5rem;
+}
+
+/* Pagination Styles */
+.pagination-custom .page-link {
+  border: none;
+  color: #007bff;
+  padding: 0.5rem 1rem;
+  margin: 0 0.25rem;
+  border-radius: 6px;
+}
+
+.pagination-custom .page-link:hover {
+  background-color: #e9ecef;
+}
+
+.pagination-custom .page-item.active .page-link {
+  background-color: #007bff;
+  border-color: #007bff;
+}
+
+/* Tooltip Styles */
+.tooltip-custom {
+  font-size: 0.875rem;
+}
+
+/* Progress Bar Styles */
+.progress-custom {
+  height: 8px;
+  border-radius: 4px;
+  background-color: #e9ecef;
+}
+
+.progress-custom .progress-bar {
+  border-radius: 4px;
+}
+
+/* List Group Styles */
+.list-group-custom .list-group-item {
+  border: none;
+  border-bottom: 1px solid #eee;
+  padding: 1rem;
+}
+
+.list-group-custom .list-group-item:last-child {
+  border-bottom: none;
+}
+
+/* Accordion Styles */
+.accordion-custom .accordion-button {
+  background-color: #f8f9fa;
+  border: none;
+  font-weight: 500;
+}
+
+.accordion-custom .accordion-button:not(.collapsed) {
+  background-color: #e3f2fd;
+  color: #007bff;
+}
+
+/* Breadcrumb Styles */
+.breadcrumb-custom {
+  background-color: transparent;
+  padding: 0;
+  margin-bottom: 1rem;
+}
+
+.breadcrumb-custom .breadcrumb-item {
+  color: #666;
+}
+
+.breadcrumb-custom .breadcrumb-item.active {
+  color: #333;
+}
+
+/* Dropdown Styles */
+.dropdown-custom .dropdown-menu {
+  border: none;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  padding: 0.5rem 0;
+}
+
+.dropdown-custom .dropdown-item {
+  padding: 0.5rem 1.5rem;
+  transition: background-color 0.2s ease;
+}
+
+.dropdown-custom .dropdown-item:hover {
+  background-color: #f8f9fa;
+}
+
+/* Nav Tabs Styles */
+.nav-tabs-custom .nav-link {
+  border: none;
+  color: #666;
+  font-weight: 500;
+  padding: 0.75rem 1.5rem;
+}
+
+.nav-tabs-custom .nav-link:hover {
+  color: #007bff;
+  border-bottom: 2px solid #007bff;
+}
+
+.nav-tabs-custom .nav-link.active {
+  color: #007bff;
+  background-color: transparent;
+  border-bottom: 2px solid #007bff;
+}
+
+/* Card Header Styles */
+.card-header-custom {
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #eee;
+  padding: 1rem 1.5rem;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Card Footer Styles */
+.card-footer-custom {
+  background-color: #f8f9fa;
+  border-top: 1px solid #eee;
+  padding: 1rem 1.5rem;
+}
+
+/* Image Styles */
+.img-custom {
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Avatar Styles */
+.avatar-custom {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.avatar-custom-lg {
+  width: 60px;
+  height: 60px;
+}
+
+.avatar-custom-sm {
+  width: 30px;
+  height: 30px;
+}
+
+/* Responsive Utilities */
+@media (max-width: 576px) {
+  .btn-custom {
+    padding: 0.5rem 1rem;
+    font-size: 0.875rem;
+  }
+  
+  .modal-custom .modal-dialog {
+    margin: 1rem;
+  }
+  
+  .table-custom {
+    font-size: 0.875rem;
+  }
+}

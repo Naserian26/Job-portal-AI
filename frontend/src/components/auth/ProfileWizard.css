@@ -1,0 +1,96 @@
+/* frontend/src/components/auth/ProfileWizard.css */
+.profile-wizard {
+  border: none;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  margin-top: 2rem;
+}
+
+.wizard-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.wizard-header h3 {
+  color: #333;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.wizard-header p {
+  color: #666;
+  margin-bottom: 1rem;
+}
+
+.wizard-step {
+  margin-bottom: 2rem;
+}
+
+.wizard-step h4 {
+  color: #333;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #007bff;
+}
+
+.wizard-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #eee;
+}
+
+.review-section {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.review-section h5 {
+  color: #333;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.review-section p {
+  margin-bottom: 0.5rem;
+  color: #666;
+}
+
+.current-resume {
+  margin-bottom: 1rem;
+}
+
+.current-resume p {
+  margin-bottom: 0.5rem;
+}
+
+.application-summary {
+  background: #e3f2fd;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-top: 1.5rem;
+}
+
+.application-summary h5 {
+  color: #1976d2;
+  margin-bottom: 1rem;
+}
+
+.application-summary p {
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.progress {
+  height: 8px;
+  border-radius: 4px;
+}
+
+.progress-bar {
+  background-color: #007bff;
+}

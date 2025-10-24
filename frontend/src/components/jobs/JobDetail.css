@@ -1,0 +1,165 @@
+/* frontend/src/components/jobs/JobDetail.css */
+.job-detail {
+  padding: 2rem 0;
+}
+
+.job-main-card {
+  border: none;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  margin-bottom: 2rem;
+}
+
+.job-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #eee;
+}
+
+.job-title-section h1 {
+  color: #333;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.company-name {
+  color: #666;
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+.job-meta {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.location {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.match-score-large {
+  text-align: center;
+  margin-left: 2rem;
+}
+
+.score-circle {
+  width: 100px;
+  height: 100px;
+  border: 4px solid #007bff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.5rem;
+}
+
+.score-value {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #007bff;
+}
+
+.score-label {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.job-details {
+  margin-bottom: 2rem;
+}
+
+.detail-section {
+  margin-bottom: 2rem;
+}
+
+.detail-section h4 {
+  color: #333;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.description-content {
+  color: #666;
+  line-height: 1.8;
+  white-space: pre-wrap;
+}
+
+.requirements {
+  margin-top: 1rem;
+}
+
+.requirement-group {
+  margin-bottom: 1.5rem;
+}
+
+.requirement-group h5 {
+  color: #333;
+  font-weight: 500;
+  margin-bottom: 0.75rem;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.salary {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #28a745;
+}
+
+.job-actions {
+  display: flex;
+  gap: 1rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #eee;
+}
+
+.match-breakdown-card {
+  border: none;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  margin-bottom: 2rem;
+}
+
+.company-info-card {
+  border: none;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+}
+
+.company-info-card h4 {
+  color: #333;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 768px) {
+  .job-header {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  
+  .match-score-large {
+    margin-left: 0;
+    align-self: center;
+  }
+  
+  .job-actions {
+    flex-direction: column;
+  }
+  
+  .job-actions .btn {
+    width: 100%;
+  }
+}

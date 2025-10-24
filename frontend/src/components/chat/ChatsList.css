@@ -1,0 +1,107 @@
+/* frontend/src/components/chat/ChatsList.css */
+.chats-list {
+  height: calc(100vh - 120px);
+}
+
+.chats-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.chats-header h4 {
+  margin: 0;
+  color: #333;
+}
+
+.chats-list-group {
+  overflow-y: auto;
+  max-height: calc(100vh - 200px);
+}
+
+.chat-item {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #f0f0f0;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.chat-item:hover {
+  background-color: #f8f9fa;
+}
+
+.chat-item-content {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.chat-avatar {
+  flex-shrink: 0;
+}
+
+.avatar-img {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.chat-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.chat-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.25rem;
+}
+
+.chat-name {
+  font-weight: 600;
+  color: #333;
+}
+
+.chat-time {
+  font-size: 0.75rem;
+  color: #6c757d;
+}
+
+.chat-preview {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.last-message {
+  color: #666;
+  font-size: 0.875rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  flex: 1;
+}
+
+.unread-badge {
+  font-size: 0.75rem;
+  margin-left: 0.5rem;
+}
+
+.no-chats {
+  padding: 2rem;
+}
+
+@media (max-width: 768px) {
+  .chats-list {
+    height: calc(100vh - 60px);
+  }
+  
+  .avatar-img {
+    width: 40px;
+    height: 40px;
+  }
+}

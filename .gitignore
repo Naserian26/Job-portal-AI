@@ -1,0 +1,14 @@
+# Python / Flask backend
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# General
+.DS_Store
+.vscode/
+.env

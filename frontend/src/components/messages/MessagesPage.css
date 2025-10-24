@@ -1,0 +1,38 @@
+/* frontend/src/components/messages/MessagesPage.css */
+.messages-page {
+  height: calc(100vh - 120px);
+  padding: 1rem;
+}
+
+.chats-sidebar {
+  border-right: 1px solid #dee2e6;
+  padding-right: 0;
+}
+
+.chat-main {
+  padding-left: 0;
+}
+
+.welcome-card {
+  height: 100%;
+  border: none;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.welcome-card h3 {
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 768px) {
+  .messages-page {
+    height: calc(100vh - 60px);
+    padding: 0.5rem;
+  }
+  
+  .chats-sidebar {
+    border-right: none;
+    border-bottom: 1px solid #dee2e6;
+    margin-bottom: 1rem;
+  }
+}
